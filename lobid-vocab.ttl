@@ -110,12 +110,12 @@ lv:IsPartOfRelation
    rdfs:comment "The relationship between a resource and a superordinate resource it is part of."@en ;
    rdfs:comment "Die Beziehung zwischen einer Ressource und der ihr übergeordneten Ressource."@de .
 
-# <http://purl.org/lobid/lv#LocatableDocument>
+# <http://purl.org/lobid/lv#LocatableResource>
 
-lv:LocatableDocument
+lv:LocatableResource
    a owl:Class ;
    rdfs:subClassOf bf:Item ;
-   rdfs:label "LocatableDocument"@en ;
+   rdfs:label "Locatable Resource"@en ;
    rdfs:label "Physischer Titel"@de ;
    rdfs:isDefinedBy <http://purl.org/lobid/lv> ;
    rdfs:comment "hbz-ALMA specific holding item type referring to resources (e.g. series) with a 'Lokalsatz' (mostly with callNumber) but without a specific copy"@en ;
@@ -204,12 +204,12 @@ lv:Statistics
    rdfs:comment "Eine systematische Sammlung und Analyse von empirischen Daten."@de .
 
 
-# <http://purl.org/lobid/lv#VirtualDocument>
+# <http://purl.org/lobid/lv#VirtualResource>
 
-lv:VirtualDocument
+lv:VirtualResource
    a owl:Class ;
    rdfs:subClassOf bf:Item ;
-   rdfs:label "Virtual Document"@en ;
+   rdfs:label "Virtual Resource"@en ;
    rdfs:label "Nur Titel"@de ;
    rdfs:isDefinedBy <http://purl.org/lobid/lv> ;
    rdfs:comment "hbz-ALMA specific holding item type referring to resources that should be represented in the catalogue but do not have a 'Lokalsatz', e.g. series, articles,..."@en ;
