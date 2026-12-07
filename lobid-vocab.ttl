@@ -116,10 +116,10 @@ lv:LocatableDocument
    a owl:Class ;
    rdfs:subClassOf bf:Item ;
    rdfs:label "LocatableDocument"@en ;
-   rdfs:label "Physikalischer Titel"@de ;
+   rdfs:label "Physischer Titel"@de ;
    rdfs:isDefinedBy <http://purl.org/lobid/lv> ;
-   rdfs:comment "hbz-ALMA specific holding item type referring to resource with an 'Lokalsatz' (mostly with callNumber) but without a specific copy e.g. series"@en ;
-   rdfs:comment "hbz-ALMA specifischer Bestandstyp bezieht sich auf Titel mit nur einen Lokalsatz (ohne Exemplare) in der Alma-IZ, z.B. Überordnungen mit zusätzlichen lokalen Informationen die für alle Bände gelten wie Signatur"@de .
+   rdfs:comment "hbz-ALMA specific holding item type referring to resources (e.g. series) with a 'Lokalsatz' (mostly with callNumber) but without a specific copy"@en ;
+   rdfs:comment "hbz-ALMA spezifischer Bestandstyp bezieht sich auf Titel mit nur einem Lokalsatz (ohne Exemplare) in der Alma-IZ. Beispiel: Überordnungen mit zusätzlichen lokalen Informationen die für alle Bände gelten"@de .
 
 # <http://purl.org/lobid/lv#Miscellaneous>
 
@@ -209,12 +209,11 @@ lv:Statistics
 lv:VirtualDocument
    a owl:Class ;
    rdfs:subClassOf bf:Item ;
-   rdfs:label "VirtualDocument"@en ;
+   rdfs:label "Virtual Document"@en ;
    rdfs:label "Nur Titel"@de ;
    rdfs:isDefinedBy <http://purl.org/lobid/lv> ;
-   rdfs:comment "hbz-ALMA specific holding item type referring to resource without an 'Lokalsatz', but that should be represented in the catalogue, e.g. series, articles,..."@en ;
-   rdfs:comment "hbz-ALMA specifischer Bestandstyp bezieht sich auf Titel ohne Lokalsatz, die aber als Bestand nachgewiesen werden sollen, z.B. Überordnungen und Artikel"@de .
-
+   rdfs:comment "hbz-ALMA specific holding item type referring to resources that should be represented in the catalogue but do not have a 'Lokalsatz', e.g. series, articles,..."@en ;
+   rdfs:comment "hbz-ALMA spezifischer Bestandstyp bezieht sich auf Titel ohne Lokalsatz, die aber als Bestand nachgewiesen werden sollen, z.B. Überordnungen und Artikel"@de .
 
 
 # <http://purl.org/lobid/lv#ags>
