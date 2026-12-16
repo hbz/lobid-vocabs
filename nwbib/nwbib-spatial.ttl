@@ -239,7 +239,7 @@ nwbib-spatial:Q56100147
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Bielefeld-Lippe"@de ;
+        skos:prefLabel  "Dekanat Bielefeld-Lippe (bis 2026)"@de ;
         foaf:focus      wd:Q56100147 .
 
 nwbib-spatial:Q55498347
@@ -1581,19 +1581,19 @@ nwbib-spatial:Q50107681
         skos:prefLabel  "Hasenbach"@de ;
         foaf:focus      wd:Q50107681 .
 
+nwbib-spatial:Q22565057
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q243337 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Sevelen"@de ;
+        foaf:focus      wd:Q22565057 .
+
 nwbib-spatial:Q1390848
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q10958 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Salchendorf"@de ;
         foaf:focus      wd:Q1390848 .
-
-nwbib-spatial:N68  a    skos:Concept ;
-        skos:broader    nwbib-spatial:N4-7 ;
-        skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "68" ;
-        skos:prefLabel  "Grafschaft Mark"@de ;
-        foaf:focus      wd:Q700198 .
 
 nwbib-spatial:Q1879628
         a               skos:Concept ;
@@ -1616,19 +1616,19 @@ nwbib-spatial:Q1583744
         skos:prefLabel  "Hanselaer"@de ;
         foaf:focus      wd:Q1583744 .
 
+nwbib-spatial:N68  a    skos:Concept ;
+        skos:broader    nwbib-spatial:N4-7 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:notation   "68" ;
+        skos:prefLabel  "Grafschaft Mark"@de ;
+        foaf:focus      wd:Q700198 .
+
 nwbib-spatial:Q1725602
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q162890 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Obermörmter"@de ;
         foaf:focus      wd:Q1725602 .
-
-nwbib-spatial:Q22565057
-        a               skos:Concept ;
-        skos:broader    nwbib-spatial:Q243337 ;
-        skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Sevelen"@de ;
-        foaf:focus      wd:Q22565057 .
 
 nwbib-spatial:Q1514479
         a               skos:Concept ;
@@ -1996,6 +1996,13 @@ nwbib-spatial:Q1520072
         skos:prefLabel  "Tenholt"@de ;
         foaf:focus      wd:Q1520072 .
 
+nwbib-spatial:Q1687167
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q10946 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Oberholzklau"@de ;
+        foaf:focus      wd:Q1687167 .
+
 nwbib-spatial:Q54785790
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q54803604 ;
@@ -2003,12 +2010,12 @@ nwbib-spatial:Q54785790
         skos:prefLabel  "Überruhr-Holthausen"@de ;
         foaf:focus      wd:Q54785790 .
 
-nwbib-spatial:Q1687167
+nwbib-spatial:Q142366992
         a               skos:Concept ;
-        skos:broader    nwbib-spatial:Q10946 ;
+        skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Oberholzklau"@de ;
-        foaf:focus      wd:Q1687167 .
+        skos:prefLabel  "Seelsorgeraum Bigge-Olsberg, Medebach-Hallenberg, Winterberg"@de ;
+        foaf:focus      wd:Q142366992 .
 
 nwbib-spatial:Q1524673
         a               skos:Concept ;
@@ -2077,7 +2084,7 @@ nwbib-spatial:Q889058
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q492224 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Eppendorf"@de ;
+        skos:prefLabel  "Bochum-Eppendorf"@de ;
         foaf:focus      wd:Q889058 .
 
 nwbib-spatial:Q3978  a  skos:Concept ;
@@ -2644,7 +2651,7 @@ nwbib-spatial:Q722335
 nwbib-spatial:Q7927  a  skos:Concept ;
         skos:broader    nwbib-spatial:N05 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "053" ;
+        skos:notation   "053000000000" ;
         skos:prefLabel  "Regierungsbezirk Köln"@de ;
         foaf:focus      wd:Q7927 .
 
@@ -3753,17 +3760,10 @@ nwbib-spatial:Q182054
 
 nwbib-spatial:Q1168004
         a               skos:Concept ;
-        skos:broader    nwbib-spatial:Q1295 ;
-        skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Stadtbezirk Aplerbeck"@de ;
-        foaf:focus      wd:Q1168004 .
-
-nwbib-spatial:Q1250666
-        a               skos:Concept ;
         skos:broader    nwbib-spatial:Q1168004 , nwbib-spatial:Q1295 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Lichtendorf"@de  ;
-        foaf:focus      wd:Q1250666 .
+        skos:prefLabel  "Lichtendorf"@de , "Stadtbezirk Aplerbeck"@de ;
+        foaf:focus      wd:Q1250666 , wd:Q1168004 .
 
 nwbib-spatial:Q28009265
         a               skos:Concept ;
@@ -4518,6 +4518,13 @@ nwbib-spatial:Q1310002
         skos:prefLabel  "Wichlinghausen"@de ;
         foaf:focus      wd:Q1310002 .
 
+nwbib-spatial:Q142401837
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Lippe"@de ;
+        foaf:focus      wd:Q142401837 .
+
 nwbib-spatial:Q19965660
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q11301 ;
@@ -4701,6 +4708,13 @@ nwbib-spatial:Q18411952
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Oberbachem"@de ;
         foaf:focus      wd:Q18411952 .
+
+nwbib-spatial:Q142367547
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Herford-Minden"@de ;
+        foaf:focus      wd:Q142367547 .
 
 nwbib-spatial:Q2565736
         a               skos:Concept ;
@@ -4980,7 +4994,7 @@ nwbib-spatial:Q14936  a  skos:Concept ;
         dct:description                "This controlled vocabulary for areas in Northrhine-Westphalia was created for use in the North Rhine-Westphalian bibliography. The initial transformation to SKOS was carried out by Felix Ostrowski for the hbz."@en ;
         dct:issued                     "2014-01-28" ;
         dct:license                    <http://creativecommons.org/publicdomain/zero/1.0/> ;
-        dct:modified                   "2026-09-21" ;
+        dct:modified                   "2026-12-16" ;
         dct:publisher                  <http://lobid.org/organisations/DE-605> ;
         dct:title                      "Raumsystematik der Nordrhein-Westfälischen Bibliographie"@de , "Spatial classification scheme of the North Rhine-Westphalian bibliography"@en ;
         vann:preferredNamespacePrefix  "nwbib-spatial" ;
@@ -5411,7 +5425,7 @@ nwbib-spatial:Q56099483
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Dortmund"@de ;
+        skos:prefLabel  "Dekanat Dortmund (bis 2026)"@de ;
         foaf:focus      wd:Q56099483 .
 
 nwbib-spatial:Q3985  a  skos:Concept ;
@@ -6387,6 +6401,13 @@ nwbib-spatial:Q2010339
         skos:prefLabel  "Oberlübbe"@de ;
         foaf:focus      wd:Q2010339 .
 
+nwbib-spatial:Q142367845
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Hochsauerland-Mitte"@de ;
+        foaf:focus      wd:Q142367845 .
+
 nwbib-spatial:Q798686
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q5628 ;
@@ -7111,6 +7132,13 @@ nwbib-spatial:Q1815335
         skos:prefLabel  "Lüdenhausen"@de ;
         foaf:focus      wd:Q1815335 .
 
+nwbib-spatial:Q142367187
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Büren-Delbrück"@de ;
+        foaf:focus      wd:Q142367187 .
+
 nwbib-spatial:Q28923830
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q6916 ;
@@ -7194,6 +7222,13 @@ nwbib-spatial:Q1503134
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Stadtbezirk Münster-Ost"@de ;
         foaf:focus      wd:Q1503134 .
+
+nwbib-spatial:Q142368393
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Höxter"@de ;
+        foaf:focus      wd:Q142368393 .
 
 nwbib-spatial:Q318846
         a               skos:Concept ;
@@ -7859,7 +7894,7 @@ nwbib-spatial:Q56099612
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Hochsauerland-West"@de ;
+        skos:prefLabel  "Dekanat Hochsauerland-West (bis 2026)"@de ;
         foaf:focus      wd:Q56099612 .
 
 nwbib-spatial:Q1646501
@@ -7951,7 +7986,7 @@ nwbib-spatial:Q56100071
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Höxter"@de ;
+        skos:prefLabel  "Dekanat Höxter (bis 2026)"@de ;
         foaf:focus      wd:Q56100071 .
 
 nwbib-spatial:Q28543311
@@ -8197,7 +8232,7 @@ nwbib-spatial:Q32750  a  skos:Concept ;
         skos:broader    nwbib-spatial:Q6218 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:notation   "05754052" ;
-        skos:prefLabel  "Werther (Westf.)"@de ;
+        skos:prefLabel  "Werther"@de ;
         foaf:focus      wd:Q32750 .
 
 nwbib-spatial:Q621848
@@ -8784,7 +8819,7 @@ nwbib-spatial:Q1183602
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Märkisches Sauerland"@de ;
+        skos:prefLabel  "Dekanat Märkisches Sauerland (bis 2026)"@de ;
         foaf:focus      wd:Q1183602 .
 
 nwbib-spatial:Q1528807
@@ -8980,7 +9015,7 @@ nwbib-spatial:Q48754909
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Paderborn"@de ;
+        skos:prefLabel  "Dekanat Paderborn (bis 2026)"@de ;
         foaf:focus      wd:Q48754909 .
 
 nwbib-spatial:Q1301886
@@ -10027,7 +10062,7 @@ nwbib-spatial:Q56008538
 nwbib-spatial:Q7920  a  skos:Concept ;
         skos:broader    nwbib-spatial:N05 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "055" ;
+        skos:notation   "055000000000" ;
         skos:prefLabel  "Regierungsbezirk Münster"@de ;
         foaf:focus      wd:Q7920 .
 
@@ -11026,7 +11061,7 @@ nwbib-spatial:Q56100630
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Hagen-Witten"@de ;
+        skos:prefLabel  "Dekanat Hagen-Witten (bis 2026)"@de ;
         foaf:focus      wd:Q56100630 .
 
 nwbib-spatial:Q54803602
@@ -11243,7 +11278,7 @@ nwbib-spatial:Q1183619
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Südsauerland"@de ;
+        skos:prefLabel  "Dekanat Südsauerland (bis 2026)"@de ;
         foaf:focus      wd:Q1183619 .
 
 nwbib-spatial:Q1538519
@@ -12462,6 +12497,13 @@ nwbib-spatial:Q1405932
         skos:prefLabel  "Blens"@de ;
         foaf:focus      wd:Q1405932 .
 
+nwbib-spatial:Q142403319
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Märkisches Sauerland"@de ;
+        foaf:focus      wd:Q142403319 .
+
 nwbib-spatial:Q1651963
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q183449 ;
@@ -12576,6 +12618,13 @@ nwbib-spatial:Q243079
         skos:prefLabel  "Weeze"@de ;
         foaf:focus      wd:Q243079 .
 
+nwbib-spatial:Q2054178
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q6111 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Parsit"@de ;
+        foaf:focus      wd:Q2054178 .
+
 nwbib-spatial:Q831391
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q5644 ;
@@ -12583,12 +12632,12 @@ nwbib-spatial:Q831391
         skos:prefLabel  "Hesborn"@de ;
         foaf:focus      wd:Q831391 .
 
-nwbib-spatial:Q2054178
+nwbib-spatial:Q142368449
         a               skos:Concept ;
-        skos:broader    nwbib-spatial:Q6111 ;
+        skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Parsit"@de ;
-        foaf:focus      wd:Q2054178 .
+        skos:prefLabel  "Seelsorgeraum Kreis Gütersloh"@de ;
+        foaf:focus      wd:Q142368449 .
 
 nwbib-spatial:Q164458
         a               skos:Concept ;
@@ -12729,6 +12778,13 @@ nwbib-spatial:Q1675319
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Itter"@de ;
         foaf:focus      wd:Q1675319 .
+
+nwbib-spatial:Q142403356
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Paderborn"@de ;
+        foaf:focus      wd:Q142403356 .
 
 nwbib-spatial:Q1562961
         a               skos:Concept ;
@@ -14060,6 +14116,13 @@ nwbib-spatial:Q153779
         skos:prefLabel  "Mülheim (Stadtbezirk)"@de ;
         foaf:focus      wd:Q153779 .
 
+nwbib-spatial:Q142367079
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Brilon-Marsberg"@de ;
+        foaf:focus      wd:Q142367079 .
+
 nwbib-spatial:Q1987623
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q5628 ;
@@ -14664,6 +14727,13 @@ nwbib-spatial:Q1457153
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Friedewalde"@de ;
         foaf:focus      wd:Q1457153 .
+
+nwbib-spatial:Q142401863
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Lippstadt-Rüthen"@de ;
+        foaf:focus      wd:Q142401863 .
 
 nwbib-spatial:Q253185
         a               skos:Concept ;
@@ -15928,6 +15998,13 @@ nwbib-spatial:Q22691465
         skos:prefLabel  "Brüxken"@de ;
         foaf:focus      wd:Q22691465 .
 
+nwbib-spatial:Q142403490
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Südsauerland"@de ;
+        foaf:focus      wd:Q142403490 .
+
 nwbib-spatial:Q1601287
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q10946 ;
@@ -16056,7 +16133,7 @@ nwbib-spatial:Q257023
 nwbib-spatial:Q7923  a  skos:Concept ;
         skos:broader    nwbib-spatial:N05 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "057" ;
+        skos:notation   "057000000000" ;
         skos:prefLabel  "Regierungsbezirk Detmold"@de ;
         foaf:focus      wd:Q7923 .
 
@@ -17511,7 +17588,7 @@ nwbib-spatial:Q56100023
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Büren-Delbrück"@de ;
+        skos:prefLabel  "Dekanat Büren-Delbrück (bis 2026)"@de ;
         foaf:focus      wd:Q56100023 .
 
 nwbib-spatial:Q18028242
@@ -19125,7 +19202,7 @@ nwbib-spatial:Q15627491
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Emschertal"@de ;
+        skos:prefLabel  "Dekanat Emschertal (bis 2026)"@de ;
         foaf:focus      wd:Q15627491 .
 
 nwbib-spatial:Q1589053
@@ -19181,7 +19258,7 @@ nwbib-spatial:Q56100236
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Hellweg"@de ;
+        skos:prefLabel  "Dekanat Hellweg (bis 2026)"@de ;
         foaf:focus      wd:Q56100236 .
 
 nwbib-spatial:Q1250657
@@ -19426,7 +19503,7 @@ nwbib-spatial:Q56100188
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Herford-Minden"@de ;
+        skos:prefLabel  "Dekanat Herford-Minden (bis 2026)"@de ;
         foaf:focus      wd:Q56100188 .
 
 nwbib-spatial:Q896720
@@ -20565,6 +20642,13 @@ nwbib-spatial:Q205050
         skos:prefLabel  "Geilenkirchen"@de ;
         foaf:focus      wd:Q205050 .
 
+nwbib-spatial:Q106595821
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q3050 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "König Ludwig"@de ;
+        foaf:focus      wd:Q106595821 .
+
 nwbib-spatial:Q11140  a  skos:Concept ;
         skos:broader    nwbib-spatial:Q5965 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
@@ -21378,7 +21462,7 @@ nwbib-spatial:Q1183597
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Lippstadt-Rüthen"@de ;
+        skos:prefLabel  "Dekanat Lippstadt-Rüthen (bis 2026)"@de ;
         foaf:focus      wd:Q1183597 .
 
 nwbib-spatial:Q547577
@@ -21955,7 +22039,7 @@ nwbib-spatial:Q2048240
 nwbib-spatial:Q7926  a  skos:Concept ;
         skos:broader    nwbib-spatial:N05 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "051" ;
+        skos:notation   "051000000000" ;
         skos:prefLabel  "Regierungsbezirk Düsseldorf"@de ;
         foaf:focus      wd:Q7926 .
 
@@ -22330,7 +22414,7 @@ nwbib-spatial:Q56100285
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Hochsauerland-Ost"@de ;
+        skos:prefLabel  "Dekanat Hochsauerland-Ost (bis 2026)"@de ;
         foaf:focus      wd:Q56100285 .
 
 nwbib-spatial:Q241866
@@ -23013,7 +23097,7 @@ nwbib-spatial:Q56100116
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Rietberg-Wiedenbrück"@de ;
+        skos:prefLabel  "Dekanat Rietberg-Wiedenbrück (bis 2026)"@de ;
         foaf:focus      wd:Q56100116 .
 
 nwbib-spatial:Q1795729
@@ -23567,7 +23651,7 @@ nwbib-spatial:Q1742454
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q16045 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Kirchberg (Jülich)"@de ;
+        skos:prefLabel  "Kirchberg"@de ;
         foaf:focus      wd:Q1742454 .
 
 nwbib-spatial:Q1507743
@@ -24157,7 +24241,7 @@ nwbib-spatial:Q56100562
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Unna"@de ;
+        skos:prefLabel  "Dekanat Unna (bis 2026)"@de ;
         foaf:focus      wd:Q56100562 .
 
 nwbib-spatial:Q908114
@@ -25114,6 +25198,14 @@ nwbib-spatial:Q1584203
         skos:prefLabel  "Happach"@de ;
         foaf:focus      wd:Q1584203 .
 
+nwbib-spatial:Q168646
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q6230 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:notation   "05766016" ;
+        skos:prefLabel  "Blomberg"@de ;
+        foaf:focus      wd:Q168646 .
+
 nwbib-spatial:Q1250708
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q2024532 ;
@@ -25127,14 +25219,6 @@ nwbib-spatial:Q43497701
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Währentrup"@de ;
         foaf:focus      wd:Q43497701 .
-
-nwbib-spatial:Q168646
-        a               skos:Concept ;
-        skos:broader    nwbib-spatial:Q6230 ;
-        skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "05766016" ;
-        skos:prefLabel  "Blomberg"@de ;
-        foaf:focus      wd:Q168646 .
 
 nwbib-spatial:Q568155
         a               skos:Concept ;
@@ -25156,6 +25240,13 @@ nwbib-spatial:Q28151475
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Lüttelforst"@de ;
         foaf:focus      wd:Q28151475 .
+
+nwbib-spatial:Q142403426
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Siegen-Wittgenstein"@de ;
+        foaf:focus      wd:Q142403426 .
 
 nwbib-spatial:Q1318117
         a               skos:Concept ;
@@ -25303,6 +25394,13 @@ nwbib-spatial:Q27973169
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Stadtbezirk Bochum-Nord"@de ;
         foaf:focus      wd:Q27973169 .
+
+nwbib-spatial:Q142366813
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Bielefeld"@de ;
+        foaf:focus      wd:Q142366813 .
 
 nwbib-spatial:Q1019064
         a               skos:Concept ;
@@ -25873,7 +25971,7 @@ nwbib-spatial:Q56099854
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Siegen"@de ;
+        skos:prefLabel  "Dekanat Siegen (bis 2026)"@de ;
         foaf:focus      wd:Q56099854 .
 
 nwbib-spatial:Q1625546
@@ -26307,7 +26405,7 @@ nwbib-spatial:Q328545
         a               skos:Concept ;
         skos:broader    nwbib-spatial:N74 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Nassau-Dillenburg"@de ;
+        skos:prefLabel  "Nassau-Dillenburg (bis 1739)"@de ;
         foaf:focus      wd:Q328545 .
 
 nwbib-spatial:Q1296113
@@ -26528,6 +26626,13 @@ nwbib-spatial:Q814017
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Beeck"@de ;
         foaf:focus      wd:Q814017 .
+
+nwbib-spatial:Q142367292
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Dortmund"@de ;
+        foaf:focus      wd:Q142367292 .
 
 nwbib-spatial:Q1799334
         a               skos:Concept ;
@@ -28549,6 +28654,13 @@ nwbib-spatial:Q1157444
         skos:prefLabel  "Dahlerbrück"@de ;
         foaf:focus      wd:Q1157444 .
 
+nwbib-spatial:Q142368505
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Kreis Unna"@de ;
+        foaf:focus      wd:Q142368505 .
+
 nwbib-spatial:Q1258325
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q14833 ;
@@ -28742,7 +28854,7 @@ nwbib-spatial:Q1591063
 nwbib-spatial:Q7924  a  skos:Concept ;
         skos:broader    nwbib-spatial:N05 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:notation   "059" ;
+        skos:notation   "059000000000" ;
         skos:prefLabel  "Regierungsbezirk Arnsberg"@de ;
         foaf:focus      wd:Q7924 .
 
@@ -29444,7 +29556,7 @@ nwbib-spatial:Q56099734
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q253765 ;
         skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Dekanat Hochsauerland-Mitte"@de ;
+        skos:prefLabel  "Dekanat Hochsauerland-Mitte (bis 2026)"@de ;
         foaf:focus      wd:Q56099734 .
 
 nwbib-spatial:Q153898
@@ -30563,6 +30675,13 @@ nwbib-spatial:Q2166846
         skos:prefLabel  "Rosellen"@de ;
         foaf:focus      wd:Q2166846 .
 
+nwbib-spatial:Q142368166
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Hochsauerland-West"@de ;
+        foaf:focus      wd:Q142368166 .
+
 nwbib-spatial:Q242195
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q6228 ;
@@ -31296,6 +31415,13 @@ nwbib-spatial:Q2103615
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Pont"@de ;
         foaf:focus      wd:Q2103615 .
+
+nwbib-spatial:Q142367475
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Hellweg"@de ;
+        foaf:focus      wd:Q142367475 .
 
 nwbib-spatial:Q1566499
         a               skos:Concept ;
@@ -32162,6 +32288,13 @@ nwbib-spatial:Q56085395
         skos:prefLabel  "Herb"@de ;
         foaf:focus      wd:Q56085395 .
 
+nwbib-spatial:Q142367343
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Hagen-Witten"@de ;
+        foaf:focus      wd:Q142367343 .
+
 nwbib-spatial:Q28823621
         a               skos:Concept ;
         skos:broader    nwbib-spatial:Q4011 ;
@@ -32211,6 +32344,13 @@ nwbib-spatial:Q1445255
         skos:inScheme   <https://nwbib.de/spatial> ;
         skos:prefLabel  "Longerich"@de ;
         foaf:focus      wd:Q1445255 .
+
+nwbib-spatial:Q142367258
+        a               skos:Concept ;
+        skos:broader    nwbib-spatial:Q253765 ;
+        skos:inScheme   <https://nwbib.de/spatial> ;
+        skos:prefLabel  "Seelsorgeraum Castrop-Rauxel, Herne, Wanne-Eickel"@de ;
+        foaf:focus      wd:Q142367258 .
 
 nwbib-spatial:Q3813  a  skos:Concept ;
         skos:broader    nwbib-spatial:Q6214 ;
