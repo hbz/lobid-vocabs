@@ -3758,12 +3758,19 @@ nwbib-spatial:Q182054
         skos:prefLabel  "Metelen"@de ;
         foaf:focus      wd:Q182054 .
 
-nwbib-spatial:Q1168004
-        a               skos:Concept ;
-        skos:broader    nwbib-spatial:Q1168004 , nwbib-spatial:Q1295 ;
-        skos:inScheme   <https://nwbib.de/spatial> ;
-        skos:prefLabel  "Lichtendorf"@de , "Stadtbezirk Aplerbeck"@de ;
-        foaf:focus      wd:Q1250666 , wd:Q1168004 .
+ nwbib-spatial:Q1168004
+-        a               skos:Concept ;
+-        skos:broader    nwbib-spatial:Q1295 ;
+-        skos:inScheme   <https://nwbib.de/spatial> ;
+-        skos:prefLabel  "Stadtbezirk Aplerbeck"@de ;
+-        foaf:focus      wd:Q1168004 .
+-
+-nwbib-spatial:Q1250666
+         a               skos:Concept ;
+         skos:broader    nwbib-spatial:Q1168004 , nwbib-spatial:Q1295 ;
+         skos:inScheme   <https://nwbib.de/spatial> ;
+-        skos:prefLabel  "Lichtendorf"@de  ;
+-        foaf:focus      wd:Q1250666 .
 
 nwbib-spatial:Q28009265
         a               skos:Concept ;
